@@ -3,28 +3,28 @@
 class Invoicerr < Formula
   desc "Reach the Invoicerr clusters through the VPN, without touching a kubeconfig"
   homepage "https://github.com/invoicerr-app/homebrew-tap"
-  version "0.1.1"
+  version "0.1.2"
 
   # The infrastructure repository is private, so the release assets live on this public tap.
   on_macos do
     on_arm do
-      url "https://github.com/invoicerr-app/homebrew-tap/releases/download/invoicerr-v0.1.1/invoicerr-0.1.1-aarch64-apple-darwin.tar.gz"
-      sha256 "9b417cc21363a560690a1bbcadd122897bb9fb31e6d0e62a8aa236148546ed6e"
+      url "https://github.com/invoicerr-app/homebrew-tap/releases/download/invoicerr-v0.1.2/invoicerr-0.1.2-aarch64-apple-darwin.tar.gz"
+      sha256 "a320e40fc5f69c7906422a56147a8dcd8da70acba77abeff28bb7855a93f63c6"
     end
     on_intel do
-      url "https://github.com/invoicerr-app/homebrew-tap/releases/download/invoicerr-v0.1.1/invoicerr-0.1.1-x86_64-apple-darwin.tar.gz"
-      sha256 "6b668dcb275d1f5f4f2b90616a94cc86445b2e0c68c05022bfbdb77d717c4f43"
+      url "https://github.com/invoicerr-app/homebrew-tap/releases/download/invoicerr-v0.1.2/invoicerr-0.1.2-x86_64-apple-darwin.tar.gz"
+      sha256 "b9ec79cb951379d458c0622f55bfd90a4aa3ee7ff5968f35a5da4de862e3fb52"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/invoicerr-app/homebrew-tap/releases/download/invoicerr-v0.1.1/invoicerr-0.1.1-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "ff7037e253be98352b52e684291b17d2eaac186555b550005c1e1c224295630e"
+      url "https://github.com/invoicerr-app/homebrew-tap/releases/download/invoicerr-v0.1.2/invoicerr-0.1.2-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "57b21b86918d3cc7a3abb88b23f72f264fbae0f5c35930b2977456e7bd9ca99d"
     end
     on_intel do
-      url "https://github.com/invoicerr-app/homebrew-tap/releases/download/invoicerr-v0.1.1/invoicerr-0.1.1-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "bb79d9268841e18e8b9cff3a6c48ae5c99753835ca2475badfca181924c51c13"
+      url "https://github.com/invoicerr-app/homebrew-tap/releases/download/invoicerr-v0.1.2/invoicerr-0.1.2-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "797a8681921ed47ed3bd0b60e2e745972f8b20ffbf2003c3016d772f8da8b4e6"
     end
   end
 
